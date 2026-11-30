@@ -1,0 +1,14 @@
+,0
+"Sigma(V<23,|b|>20) TRILEGAL [deg^-2]",10266.979264475323
+"Sigma(V<23,|b|>45) TRILEGAL [deg^-2]",5163.948661482242
+Kochanek Sigma(V<23) [deg^-2],4000.0
+"Kochanek Sigma_pair = pi th^2 (40)^2 (their eq 1, no 1/2)",0.003490658503988659
+Same with 1/2 for distinct pairs,0.0017453292519943296
+TRILEGAL Sigma with f=1%: pairs with 1/2,0.011498541440680833
+"our Cep+RRL+EB(depth>0.1, x4) at |b|>20 [deg^-2], r 17-24",31.938691088601686
+our effective f_var = that / Sigma(17<r<24),0.0018131043000797627
+our variable star pairs th<3 (1/2),0.001112734652013298
+our variable-star/AGN pairs th<3,0.02570367416481197
+Kochanek lens density (1 per 5 deg^2),0.2
+our lens density reference (TT23),0.058
+lens catalog density (2830/20000),0.1415

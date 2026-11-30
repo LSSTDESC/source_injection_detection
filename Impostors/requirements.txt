@@ -1,0 +1,9 @@
+# Inside the Rubin Science Pipelines (setup lsst_distrib): lsst.daf.butler, lsst.source.injection,
+# lsst.ip.diffim, lsst.ap.association, numpy, scipy, pandas, astropy, h5py, healpy, matplotlib.
+# Also used, and present on the RSP:
+rubin_sim        # QSONumberCountsMetric (AGN counts), OpSim access, MAF maps (scripts/rates)
+rubin_scheduler  # WFD footprint (scripts/rates/1_wfd_coverage.py)
+slsim            # only for scripts/inputs/build_agn_parent.py
+pyvo             # only for scripts/inputs/query_sampler_inputs.py and query_parent_slices.py (Data Lab TAP)
+astro-datalab    # only for scripts/inputs/query_cepheid_parent.py (Data Lab account)
+phoebe           # only for scripts/validation/phoebe_crosscheck.py (pip install phoebe if missing)

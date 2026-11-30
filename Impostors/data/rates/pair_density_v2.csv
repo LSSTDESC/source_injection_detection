@@ -1,0 +1,257 @@
+theta,pair,b_lo,b_hi,per_deg2
+1.5,variable star + AGN,-90,-60,0.003071627347198843
+1.5,variable star + AGN,-60,-45,0.004343733596926708
+1.5,variable star + AGN,-45,-30,0.006459916286293692
+1.5,variable star + AGN,-30,-20,0.011718112594424568
+1.5,variable star + AGN,-20,-10,0.02302961494586742
+1.5,variable star + AGN,-10,-5,0.0739281050171693
+1.5,variable star + AGN,-5,-2,0.13663389991844427
+1.5,variable star + AGN,-2,0,0.07396991114604631
+1.5,variable star + AGN,0,2,0.10678927444746067
+1.5,variable star + AGN,2,5,0.12387270001392216
+1.5,variable star + AGN,5,10,0.06644913774242334
+1.5,variable star + AGN,10,20,0.020804930575386935
+1.5,variable star + AGN,20,30,0.010352908921284085
+1.5,variable star + AGN,30,45,0.006140162198368459
+1.5,variable star + AGN,45,60,0.004316112348719249
+1.5,variable star + AGN,60,90,0.0028717166322263558
+1.5,variable star + variable star,-90,-60,5.983954634012991e-05
+1.5,variable star + variable star,-60,-45,0.00012195138893095623
+1.5,variable star + variable star,-45,-30,0.00028732863447428837
+1.5,variable star + variable star,-30,-20,0.0010053801791113
+1.5,variable star + variable star,-20,-10,0.00462282572029813
+1.5,variable star + variable star,-10,-5,0.06366135082855132
+1.5,variable star + variable star,-5,-2,0.8298406497952037
+1.5,variable star + variable star,-2,0,2.486198482082378
+1.5,variable star + variable star,0,2,2.4338133547870786
+1.5,variable star + variable star,2,5,0.50903590948356
+1.5,variable star + variable star,5,10,0.05213536154729592
+1.5,variable star + variable star,10,20,0.0035532791274290507
+1.5,variable star + variable star,20,30,0.0007687595442515841
+1.5,variable star + variable star,30,45,0.00025429604337666694
+1.5,variable star + variable star,45,60,0.00012098717463016594
+1.5,variable star + variable star,60,90,5.251232572094681e-05
+1.5,AGN + AGN (chance),-90,-60,0.03941747196089839
+1.5,AGN + AGN (chance),-60,-45,0.03867939046547498
+1.5,AGN + AGN (chance),-45,-30,0.036309049481158456
+1.5,AGN + AGN (chance),-30,-20,0.03414483536391918
+1.5,AGN + AGN (chance),-20,-10,0.028681762878609896
+1.5,AGN + AGN (chance),-10,-5,0.02146264821708144
+1.5,AGN + AGN (chance),-5,-2,0.005624219123132472
+1.5,AGN + AGN (chance),-2,0,0.0005501921703341999
+1.5,AGN + AGN (chance),0,2,0.00117140752746966
+1.5,AGN + AGN (chance),2,5,0.007536033078838577
+1.5,AGN + AGN (chance),5,10,0.021173191168464063
+1.5,AGN + AGN (chance),10,20,0.030453921625899112
+1.5,AGN + AGN (chance),20,30,0.03485573738038918
+1.5,AGN + AGN (chance),30,45,0.037064666167877444
+1.5,AGN + AGN (chance),45,60,0.0384933896169397
+1.5,AGN + AGN (chance),60,90,0.039261051108406296
+1.5,AGN + AGN (physical pair),-90,-60,0.18391935557398817
+1.5,AGN + AGN (physical pair),-60,-45,0.18047551541259935
+1.5,AGN + AGN (physical pair),-45,-30,0.16941565884040297
+1.5,AGN + AGN (physical pair),-30,-20,0.15931757679796182
+1.5,AGN + AGN (physical pair),-20,-10,0.13382723657652956
+1.5,AGN + AGN (physical pair),-10,-5,0.10014331799138691
+1.5,AGN + AGN (physical pair),-5,-2,0.026242239932574535
+1.5,AGN + AGN (physical pair),-2,0,0.002567160814120704
+1.5,AGN + AGN (physical pair),0,2,0.0054657111897093965
+1.5,AGN + AGN (physical pair),2,5,0.03516263926867672
+1.5,AGN + AGN (physical pair),5,10,0.09879273026468371
+1.5,AGN + AGN (physical pair),10,20,0.14209601381063425
+1.5,AGN + AGN (physical pair),20,30,0.16263459928167445
+1.5,AGN + AGN (physical pair),30,45,0.1729413170617158
+1.5,AGN + AGN (physical pair),45,60,0.1796076475738714
+1.5,AGN + AGN (physical pair),60,90,0.18318950606925033
+1.5,bright star (r<20) + AGN,-90,-60,0.12789668088050693
+1.5,bright star (r<20) + AGN,-60,-45,0.17509507184370696
+1.5,bright star (r<20) + AGN,-45,-30,0.31107046026112567
+1.5,bright star (r<20) + AGN,-30,-20,0.6762273742913602
+1.5,bright star (r<20) + AGN,-20,-10,1.8232576223863866
+1.5,bright star (r<20) + AGN,-10,-5,5.783934686404982
+1.5,bright star (r<20) + AGN,-5,-2,4.1000191821014775
+1.5,bright star (r<20) + AGN,-2,0,0.716064327749968
+1.5,bright star (r<20) + AGN,0,2,1.8312823574113288
+1.5,bright star (r<20) + AGN,2,5,2.97507754374517
+1.5,bright star (r<20) + AGN,5,10,3.419732563693251
+1.5,bright star (r<20) + AGN,10,20,1.5235741157506064
+1.5,bright star (r<20) + AGN,20,30,0.58671172773129
+1.5,bright star (r<20) + AGN,30,45,0.2947030681900454
+1.5,bright star (r<20) + AGN,45,60,0.1746944665472702
+1.5,bright star (r<20) + AGN,60,90,0.13314003172208727
+1.5,dim star (r>20) + AGN,-90,-60,0.776070588895605
+1.5,dim star (r>20) + AGN,-60,-45,1.0444104134786123
+1.5,dim star (r>20) + AGN,-45,-30,1.770460067294621
+1.5,dim star (r>20) + AGN,-30,-20,3.5155925874877774
+1.5,dim star (r>20) + AGN,-20,-10,8.182195841064358
+1.5,dim star (r>20) + AGN,-10,-5,28.027773952700443
+1.5,dim star (r>20) + AGN,-5,-2,46.657839492678455
+1.5,dim star (r>20) + AGN,-2,0,7.0719060630692585
+1.5,dim star (r>20) + AGN,0,2,13.520707998020269
+1.5,dim star (r>20) + AGN,2,5,33.97682707037245
+1.5,dim star (r>20) + AGN,5,10,22.038616778725675
+1.5,dim star (r>20) + AGN,10,20,7.476888876756471
+1.5,dim star (r>20) + AGN,20,30,3.1891510412551956
+1.5,dim star (r>20) + AGN,30,45,1.730953931998427
+1.5,dim star (r>20) + AGN,45,60,1.0759853392401861
+1.5,dim star (r>20) + AGN,60,90,0.8251355149170091
+1.5,bright star + bright star,-90,-60,0.1037456245067968
+1.5,bright star + bright star,-60,-45,0.19815645887257663
+1.5,bright star + bright star,-45,-30,0.6662583614126414
+1.5,bright star + bright star,-30,-20,3.3481158780472446
+1.5,bright star + bright star,-20,-10,28.975453597983083
+1.5,bright star + bright star,-10,-5,389.6758232981449
+1.5,bright star + bright star,-5,-2,747.2218331812376
+1.5,bright star + bright star,-2,0,232.98592252074315
+1.5,bright star + bright star,0,2,715.7191229191698
+1.5,bright star + bright star,2,5,293.62551552987895
+1.5,bright star + bright star,5,10,138.08228899149395
+1.5,bright star + bright star,10,20,19.05565820635677
+1.5,bright star + bright star,20,30,2.468966928606058
+1.5,bright star + bright star,30,45,0.5857998154310647
+1.5,bright star + bright star,45,60,0.19820387958771277
+1.5,bright star + bright star,60,90,0.11287438534193357
+1.5,bright star + dim star,-90,-60,1.2590464013926326
+1.5,bright star + dim star,-60,-45,2.3639348265529563
+1.5,bright star + dim star,-45,-30,7.584029820073794
+1.5,bright star + dim star,-30,-20,34.81258467315912
+1.5,bright star + dim star,-20,-10,260.0650977803812
+1.5,bright star + dim star,-10,-5,3776.5799520192313
+1.5,bright star + dim star,-5,-2,17006.630851968654
+1.5,bright star + dim star,-2,0,4601.973577601671
+1.5,bright star + dim star,0,2,10568.58242578011
+1.5,bright star + dim star,2,5,6706.691316723671
+1.5,bright star + dim star,5,10,1779.7547582061486
+1.5,bright star + dim star,10,20,187.03000715155778
+1.5,bright star + dim star,20,30,26.840808114184647
+1.5,bright star + dim star,30,45,6.881451897409226
+1.5,bright star + dim star,45,60,2.4415709648044213
+1.5,bright star + dim star,60,90,1.3990782917112132
+3.0,variable star + AGN,-90,-60,0.012286509388795372
+3.0,variable star + AGN,-60,-45,0.017374934387706834
+3.0,variable star + AGN,-45,-30,0.02583966514517477
+3.0,variable star + AGN,-30,-20,0.04687245037769827
+3.0,variable star + AGN,-20,-10,0.09211845978346968
+3.0,variable star + AGN,-10,-5,0.2957124200686772
+3.0,variable star + AGN,-5,-2,0.5465355996737771
+3.0,variable star + AGN,-2,0,0.29587964458418525
+3.0,variable star + AGN,0,2,0.4271570977898427
+3.0,variable star + AGN,2,5,0.49549080005568863
+3.0,variable star + AGN,5,10,0.26579655096969335
+3.0,variable star + AGN,10,20,0.08321972230154774
+3.0,variable star + AGN,20,30,0.04141163568513634
+3.0,variable star + AGN,30,45,0.024560648793473836
+3.0,variable star + AGN,45,60,0.017264449394876997
+3.0,variable star + AGN,60,90,0.011486866528905423
+3.0,variable star + variable star,-90,-60,0.00023935818536051964
+3.0,variable star + variable star,-60,-45,0.00048780555572382493
+3.0,variable star + variable star,-45,-30,0.0011493145378971535
+3.0,variable star + variable star,-30,-20,0.0040215207164452
+3.0,variable star + variable star,-20,-10,0.01849130288119252
+3.0,variable star + variable star,-10,-5,0.25464540331420527
+3.0,variable star + variable star,-5,-2,3.3193625991808147
+3.0,variable star + variable star,-2,0,9.944793928329512
+3.0,variable star + variable star,0,2,9.735253419148314
+3.0,variable star + variable star,2,5,2.03614363793424
+3.0,variable star + variable star,5,10,0.2085414461891837
+3.0,variable star + variable star,10,20,0.014213116509716203
+3.0,variable star + variable star,20,30,0.0030750381770063362
+3.0,variable star + variable star,30,45,0.0010171841735066678
+3.0,variable star + variable star,45,60,0.0004839486985206638
+3.0,variable star + variable star,60,90,0.00021004930288378725
+3.0,AGN + AGN (chance),-90,-60,0.15766988784359356
+3.0,AGN + AGN (chance),-60,-45,0.15471756186189992
+3.0,AGN + AGN (chance),-45,-30,0.14523619792463383
+3.0,AGN + AGN (chance),-30,-20,0.1365793414556767
+3.0,AGN + AGN (chance),-20,-10,0.11472705151443958
+3.0,AGN + AGN (chance),-10,-5,0.08585059286832576
+3.0,AGN + AGN (chance),-5,-2,0.022496876492529887
+3.0,AGN + AGN (chance),-2,0,0.0022007686813367996
+3.0,AGN + AGN (chance),0,2,0.00468563010987864
+3.0,AGN + AGN (chance),2,5,0.03014413231535431
+3.0,AGN + AGN (chance),5,10,0.08469276467385625
+3.0,AGN + AGN (chance),10,20,0.12181568650359645
+3.0,AGN + AGN (chance),20,30,0.13942294952155673
+3.0,AGN + AGN (chance),30,45,0.14825866467150978
+3.0,AGN + AGN (chance),45,60,0.1539735584677588
+3.0,AGN + AGN (chance),60,90,0.15704420443362518
+3.0,AGN + AGN (physical pair),-90,-60,0.44963546582267155
+3.0,AGN + AGN (physical pair),-60,-45,0.4412161634042159
+3.0,AGN + AGN (physical pair),-45,-30,0.41417766195747213
+3.0,AGN + AGN (physical pair),-30,-20,0.3894904515825857
+3.0,AGN + AGN (physical pair),-20,-10,0.3271731334097775
+3.0,AGN + AGN (physical pair),-10,-5,0.24482462595390647
+3.0,AGN + AGN (physical pair),-5,-2,0.06415551935514864
+3.0,AGN + AGN (physical pair),-2,0,0.00627604715608368
+3.0,AGN + AGN (physical pair),0,2,0.013362256458366742
+3.0,AGN + AGN (physical pair),2,5,0.08596359876198963
+3.0,AGN + AGN (physical pair),5,10,0.24152278673347555
+3.0,AGN + AGN (physical pair),10,20,0.34738816456752253
+3.0,AGN + AGN (physical pair),20,30,0.3975997174342074
+3.0,AGN + AGN (physical pair),30,45,0.42279698846459335
+3.0,AGN + AGN (physical pair),45,60,0.4390944500112936
+3.0,AGN + AGN (physical pair),60,90,0.4478511717171431
+3.0,bright star (r<20) + AGN,-90,-60,0.5115867235220277
+3.0,bright star (r<20) + AGN,-60,-45,0.7003802873748278
+3.0,bright star (r<20) + AGN,-45,-30,1.2442818410445027
+3.0,bright star (r<20) + AGN,-30,-20,2.7049094971654406
+3.0,bright star (r<20) + AGN,-20,-10,7.293030489545546
+3.0,bright star (r<20) + AGN,-10,-5,23.13573874561993
+3.0,bright star (r<20) + AGN,-5,-2,16.40007672840591
+3.0,bright star (r<20) + AGN,-2,0,2.864257310999872
+3.0,bright star (r<20) + AGN,0,2,7.325129429645315
+3.0,bright star (r<20) + AGN,2,5,11.90031017498068
+3.0,bright star (r<20) + AGN,5,10,13.678930254773004
+3.0,bright star (r<20) + AGN,10,20,6.094296463002426
+3.0,bright star (r<20) + AGN,20,30,2.34684691092516
+3.0,bright star (r<20) + AGN,30,45,1.1788122727601815
+3.0,bright star (r<20) + AGN,45,60,0.6987778661890808
+3.0,bright star (r<20) + AGN,60,90,0.5325601268883491
+3.0,dim star (r>20) + AGN,-90,-60,3.10428235558242
+3.0,dim star (r>20) + AGN,-60,-45,4.177641653914449
+3.0,dim star (r>20) + AGN,-45,-30,7.081840269178484
+3.0,dim star (r>20) + AGN,-30,-20,14.06237034995111
+3.0,dim star (r>20) + AGN,-20,-10,32.72878336425743
+3.0,dim star (r>20) + AGN,-10,-5,112.11109581080177
+3.0,dim star (r>20) + AGN,-5,-2,186.63135797071382
+3.0,dim star (r>20) + AGN,-2,0,28.287624252277034
+3.0,dim star (r>20) + AGN,0,2,54.082831992081076
+3.0,dim star (r>20) + AGN,2,5,135.9073082814898
+3.0,dim star (r>20) + AGN,5,10,88.1544671149027
+3.0,dim star (r>20) + AGN,10,20,29.907555507025883
+3.0,dim star (r>20) + AGN,20,30,12.756604165020782
+3.0,dim star (r>20) + AGN,30,45,6.923815727993708
+3.0,dim star (r>20) + AGN,45,60,4.3039413569607445
+3.0,dim star (r>20) + AGN,60,90,3.3005420596680364
+3.0,bright star + bright star,-90,-60,0.4149824980271872
+3.0,bright star + bright star,-60,-45,0.7926258354903065
+3.0,bright star + bright star,-45,-30,2.6650334456505655
+3.0,bright star + bright star,-30,-20,13.392463512188979
+3.0,bright star + bright star,-20,-10,115.90181439193233
+3.0,bright star + bright star,-10,-5,1558.7032931925796
+3.0,bright star + bright star,-5,-2,2988.8873327249503
+3.0,bright star + bright star,-2,0,931.9436900829726
+3.0,bright star + bright star,0,2,2862.876491676679
+3.0,bright star + bright star,2,5,1174.5020621195158
+3.0,bright star + bright star,5,10,552.3291559659758
+3.0,bright star + bright star,10,20,76.22263282542708
+3.0,bright star + bright star,20,30,9.875867714424231
+3.0,bright star + bright star,30,45,2.343199261724259
+3.0,bright star + bright star,45,60,0.7928155183508511
+3.0,bright star + bright star,60,90,0.4514975413677343
+3.0,bright star + dim star,-90,-60,5.03618560557053
+3.0,bright star + dim star,-60,-45,9.455739306211825
+3.0,bright star + dim star,-45,-30,30.336119280295176
+3.0,bright star + dim star,-30,-20,139.2503386926365
+3.0,bright star + dim star,-20,-10,1040.260391121525
+3.0,bright star + dim star,-10,-5,15106.319808076925
+3.0,bright star + dim star,-5,-2,68026.52340787461
+3.0,bright star + dim star,-2,0,18407.894310406686
+3.0,bright star + dim star,0,2,42274.32970312044
+3.0,bright star + dim star,2,5,26826.765266894683
+3.0,bright star + dim star,5,10,7119.019032824594
+3.0,bright star + dim star,10,20,748.1200286062311
+3.0,bright star + dim star,20,30,107.36323245673859
+3.0,bright star + dim star,30,45,27.525807589636905
+3.0,bright star + dim star,45,60,9.766283859217685
+3.0,bright star + dim star,60,90,5.596313166844853
