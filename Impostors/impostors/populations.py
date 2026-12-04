@@ -23,7 +23,7 @@ MAGS = [f"{b}mag" for b in BANDS]
 ZSUN = 0.0152  # PARSEC solar metallicity, the isochrones behind TRILEGAL (Bressan+2012)
 TSUN = 5772.0
 STAR_SPLIT_R = 20.0  # bright/dim cut. See density notes: ~1% subtraction residual reaches 5 sigma near here
-STAR_BRIGHT_LIMIT_R = 16.0  # single-visit saturation is near r ~ 16 (SMTN-002 bright limit)
+STAR_BRIGHT_LIMIT_R = 17.0  # bright end of the r = 17-24 range used throughout (rates, other samplers); saturation is near r ~ 16
 FALLBACKS = set()  # parent tables replaced by a stand-in this session; see load_parent
 
 

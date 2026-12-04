@@ -9,6 +9,8 @@ Inputs: /rubin/rubin_sim_data/maps/TriMaps (TRILEGAL cumulative star counts per 
 maps, no close binaries), data/inputs/eb_parent_1pct.csv.gz (eclipse-depth distribution), and from data/rates:
 density_vs_latitude.csv, agn_density_vs_latitude.csv,
 binary_agn_density.csv, wfd_bounds.json (scripts 1-4).
+Also writes star_density_vs_latitude.csv: TRILEGAL static-star densities (17 <= r < 20, 20 <= r < 24), before the
+single-star factor applied to the pair rates.
 """
 import json
 import sys
@@ -176,6 +178,8 @@ LENS_COLOR = "#1f1f1e"
 
 def main():
     dens, area, f_deep, _ = load_densities()
+    pd.DataFrame({"b_lo": EDGES[:-1], "b_hi": EDGES[1:], "star_bright_per_deg2": dens["star_bright"],
+                  "star_dim_per_deg2": dens["star_dim"]}).to_csv(config.RATES / "star_density_vs_latitude.csv", index=False)
     wfd = json.loads((config.RATES / "wfd_bounds.json").read_text())
     bin_tab = pd.read_csv(config.RATES / "binary_agn_density.csv")
     rows = []

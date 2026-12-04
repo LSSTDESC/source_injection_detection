@@ -142,3 +142,9 @@ def n_systems():
 
     with h5py.File(STAMPS_H5, "r") as f:
         return len(f.keys())
+
+
+def blend_mags(system: int) -> dict:
+    """Mean ugrizy magnitudes of the unresolved system: lens galaxy + host + all quasar images."""
+    srcs, _ = load_system(system)
+    return {f"{b}mag": -2.5 * np.log10(sum(10 ** (-0.4 * s.mean_mags[b]) for s in srcs)) for b in BANDS}

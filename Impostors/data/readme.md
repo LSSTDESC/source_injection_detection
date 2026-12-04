@@ -8,7 +8,7 @@ use a copy elsewhere with the same layout.
 
 | File | Size | Content | Made by |
 |---|---|---|---|
-| `allstars_sampler_input.parquet` | 9.4 MB | LSST-SIM DR2 field stars, 16 ≤ r < 24, the 294,214 rows the static-star samplers draw from (200,000 dim + all 94,214 bright from a 0.02% `random_id` sample) | `scripts/inputs/query_sampler_inputs.py allstars` (writes the full 1.1M-row, 63 MB sample, which works the same) |
+| `allstars_sampler_input.parquet` | 9.4 MB | LSST-SIM DR2 field stars, 16 ≤ r < 24, the 294,214 rows the static-star samplers draw from (they use 17 ≤ r < 24) (200,000 dim + all 94,214 bright from a 0.02% `random_id` sample) | `scripts/inputs/query_sampler_inputs.py allstars` (writes the full 1.1M-row, 63 MB sample, which works the same) |
 | `eb_sampler_input.parquet` | 1.9 MB | LSST-SIM DR2 binaries with component parameters | `scripts/inputs/query_sampler_inputs.py eb` |
 | `rrl_sampler_input.parquet` | 0.2 MB | horizontal-branch stars with present mass | `scripts/inputs/query_sampler_inputs.py rrl` |
 | `agn_parent.parquet` | 2.0 MB | slsim `QuasarRate` sample (z, M_i, ugrizy) | `scripts/inputs/build_agn_parent.py` |
@@ -38,6 +38,7 @@ Rerunning them reproduces these files exactly.
 | `density_vs_latitude.csv` | `3_population_density.py` | Cepheid, RR Lyrae, EB and AGN densities vs latitude |
 | `binary_agn_density.csv` | `4_binary_agn_density.py` | physical binary quasars per deg² (Hennawi+06 calibration) |
 | `pair_density_v2.csv`, `pair_density_v2_highlat_summary.csv`, `kochanek_comparison.csv` | `5_pair_rates.py` | pairs per deg² vs latitude at θ < 1.5″ and 3″, by pair type; high-latitude summary and ratio to lenses; check against Kochanek+06 |
+| `star_density_vs_latitude.csv` | `5_pair_rates.py` | TRILEGAL static stars per deg² vs latitude, 17 ≤ r < 20 and 20 ≤ r < 24 (before the single-star factor used for pairs) |
 | `pair_density_v2_survey_summary.csv` | `6_pair_rates_survey.py` | area-weighted totals over the low-dust WFD, per lens |
 
 ## External inputs (on the RSP, not copied here)
