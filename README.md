@@ -13,5 +13,6 @@ Organization is roughly one folder per science case.
 * `ANTARES` This folder stores the code for studying ANTARES alerts and ZTF data for lens systems and candidates.
 
 * `DP1` This folder stores the code for some basic analysis of the DP1 data.
+* `Impostors` This folder stores the code for lensed-AGN impostors: populations, light curves, pair rates and pixel injection of AGN/star pairs, binary quasars and variable-star pairs, with real slsim lensed AGN as the reference. Test it with `bash run.sh`.
 
 Note: the code for lensed AGN search -- making broker filters, analyzing simulated DIA sources, analyzing clusters, is stored in `lantern` [here](https://github.com/drphilmarshall/lantern/tree/main).

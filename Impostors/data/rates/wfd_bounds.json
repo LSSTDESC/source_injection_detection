@@ -1,0 +1,24 @@
+{
+ "lowdust_half_coverage_b_south": -12.0,
+ "lowdust_half_coverage_b_north": 10.0,
+ "lowdust_abs_b_percentiles_1_5_50": [
+  8.29,
+  12.66,
+  40.06
+ ],
+ "lowdust_plateau_frac": 0.4781990671631842,
+ "lowdust_b_min": -89.79921617652306,
+ "lowdust_b_max": 77.65622809714532,
+ "wfd_b_max_north": 83.16633875865416,
+ "wfd_area_deg2": 19883.915572109054,
+ "lowdust_area_deg2": 17579.6348691818,
+ "labels_in_wfd": [
+  "lowdust",
+  "euclid_overlap",
+  "LMC_SMC",
+  "virgo",
+  "bulgy"
+ ],
+ "nside": 128,
+ "note": "bulgy WFD-level coverage reaches b=0 near the bulge; low-dust WFD is excluded near the plane by E(B-V)."
+}

@@ -1,0 +1,7 @@
+# outputs (data/ is versioned and must stay in git)
+runs/
+figures/
+notebooks/tutorial_run/
+data/external/
+__pycache__/
+.ipynb_checkpoints/
