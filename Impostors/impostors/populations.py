@@ -5,9 +5,8 @@
     sources[0].mag(mjd_array, "r")
 
 Kinds: cep, rrl, eb, agn, star_bright, star_dim. Parent tables: ``config.SAMPLER_INPUTS`` and
-``config.CATALOGS`` (scripts/query_sampler_inputs.py, scripts/build_agn_parent.py). Parameter
-provenance: docs/SOURCE_NOTES_lightcurves.md. Real lensed AGN are not a population here: they are
-the slsim systems in ``impostors.injection.slagn_source``.
+``config.CATALOGS`` (scripts/query_sampler_inputs.py, scripts/build_agn_parent.py). Real lensed AGN
+are not a population here: they are the slsim systems in ``impostors.injection.slagn_source``.
 """
 from __future__ import annotations
 
@@ -35,7 +34,7 @@ def _blackbody_ratio(band, t1, t2):
 
 def load_parent(name):
     """Parent table from query_sampler_inputs.py. If absent (Data Lab down), a stand-in built from the
-    *_parent_1pct.csv.gz tables in data/inputs, flagged by FALLBACKS. Stand-ins and what they approximate are in SOURCE_NOTES."""
+    *_parent_1pct.csv.gz tables in data/inputs, flagged by FALLBACKS."""
     path = DATA / f"{name}_sampler_input.parquet"
     if path.exists():
         return pd.read_parquet(path)

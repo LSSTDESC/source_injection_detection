@@ -5,10 +5,10 @@ A&A 698, A97 (arXiv/HAL: hal-05096955); data + templates on Zenodo
 light curves of 75 real Galactic Cepheids ("gold sample"), fitted with
 atmosphere models along the pulsation cycle.
 
-PROVENANCE CORRECTION (verified this session, see SOURCE_NOTES.md): the
+PROVENANCE CORRECTION: the
 file used here, ``data/PCA_data.fits``, was already present in this
 project's v0/v1/v2 iterations under ``Cepheids/data/PCA_data.fits``, where
-v2's SOURCE_NOTES.md flagged its authorship as "inferred, not confirmed" to
+v2's notes flagged its authorship as "inferred, not confirmed" to
 be Yoachim, McCommas, Dalcanton & Williams (2009). Comparing this file's
 actual structure (filter table with per-filter ``LAMBDA``/``A_LAMBDA_5500K``
 including JWST NIRCam / HST WFC3 mid-IR filters; a PCA table with columns
@@ -40,8 +40,8 @@ for that comparison). No native LSST ugrizy filter exists in this file (it
 predates/is independent of LSST-specific template work) -- the ugrizy
 light curve in the final deliverable notebook uses TRILEGAL/LSST-SIM DR2's
 own real per-star ugrizy mean magnitudes as each band's anchor, modulated by
-this template's real Gaia-band phase shape (documented approximation,
-flagged in SOURCE_NOTES.md; the u-band remains the weakest-grounded band, as
+this template's real Gaia-band phase shape (a documented
+approximation; the u-band remains the weakest-grounded band, as
 in v2).
 """
 from __future__ import annotations

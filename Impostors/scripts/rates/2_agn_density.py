@@ -4,7 +4,7 @@ variable-star plots.
 
 Everything physical comes from Rubin's own MAF tooling (rubin_sim), so the
 numbers are the ones the Rubin AGN Science Collaboration / survey-cadence
-team use (see SOURCE_NOTES.md):
+team use:
 
 * Quasar number counts: ``rubin_sim.maf.metrics.QSONumberCountsMetric``'s
   lookup tables (``rubin_sim_data/maf/quasarNumberCounts``): Shen et al.

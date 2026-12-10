@@ -32,7 +32,7 @@ FOOT_NSIDE = 32
 EDGES = np.array([-90, -60, -45, -30, -20, -10, -5, -2, 0, 2, 5, 10, 20, 30, 45, 60, 90])
 C = 0.5 * (EDGES[1:] + EDGES[:-1])
 ARCSEC2_PER_DEG2 = 3600.0**2
-LENS = dict(low=0.017, ref=0.058, high=0.157)  # Taak & Treu 2023 / OM10, per deg^2 (see SOURCE_NOTES section 4)
+LENS = dict(low=0.017, ref=0.058, high=0.157)  # Taak & Treu 2023 / OM10, per deg^2
 DEPTH_CUT = 0.1  # mag: an eclipse this deep is at least comparable to AGN variability (Kochanek's criterion)
 STAR_SAMPLE_FRAC = 0.02 / 100  # allstars: 20 slices of 0.001%
 EB_SAMPLE_FRAC = 0.3 / 100

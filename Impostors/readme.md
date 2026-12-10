@@ -48,7 +48,6 @@ scripts/
 data/
   inputs/              every population input, versioned (22 MB in all)
   rates/               the pair-rate tables the notebooks and slides use
-docs/                  sources and method: SOURCE_NOTES_populations, _lightcurves, _rates
 ```
 
 ## Reproducing the analysis

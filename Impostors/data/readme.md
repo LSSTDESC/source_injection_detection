@@ -28,7 +28,7 @@ the same seed.
 
 ## `rates/`: pair-rate tables
 
-Written by `scripts/rates/1_*.py` to `6_*.py`, in that order (see `../docs/SOURCE_NOTES_rates.md`).
+Written by `scripts/rates/1_*.py` to `6_*.py`, in that order.
 Rerunning them reproduces these files exactly.
 
 | File | Script | Content |

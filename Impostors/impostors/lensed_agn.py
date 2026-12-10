@@ -4,7 +4,7 @@ Source: ``config.LENSED_AGN_CATALOG``, the 2026-10-22 ugrizy version of the
 timedilatesme/lensed-agn-forecast LSST sample (P. Sharma, slsim). Not distributed with this package;
 only scripts/rates/3_population_density.py uses it, for the magnitude and color figures. HDU ``CATALOG`` has the
 documented column names; HDU ``ORIGINAL``
-has the source columns in the same row order. See docs/SOURCE_NOTES_populations.md.
+has the source columns in the same row order.
 
 Each row is one lens system. Two magnitude sets are built per band:
 

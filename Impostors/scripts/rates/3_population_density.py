@@ -21,7 +21,6 @@ Inputs (TRILEGAL / LSST-SIM DR2 via NOIRLab Astro Data Lab):
   Lensed AGN optional: config.LENSED_AGN_CATALOG (slsim, timedilatesme/lensed-agn-forecast; not distributed),
             magnitude / color plots only: unresolved blend of quasar images + lensed host +
             deflector, blended rmag 17-24, all ugrizy. No Galactic extinction.
-            See docs/SOURCE_NOTES_populations.md.
 Empirical sets used only where TRILEGAL has no column:
   RR Lyrae periods / amplitudes  Sesar et al. 2010 (data/inputs/sesar2010/table2.dat.gz)
   Cepheid amplitudes             OGLE bulge Cepheids (data/inputs/ogle/ogle_cepF.dat)
@@ -110,7 +109,7 @@ def load_all() -> dict:
 
 
 def load_agn() -> pd.DataFrame:
-    """AGN density per latitude bin (no catalog: TRILEGAL has no AGN). See docs/SOURCE_NOTES_rates.md."""
+    """AGN density per latitude bin (no catalog: TRILEGAL has no AGN)."""
     return pd.read_csv(config.RATES / "agn_density_vs_latitude.csv")
 
 
@@ -216,7 +215,7 @@ def fig_density_vs_latitude(data, agn=None):
              "Open circles: Magellanic Cloud members, averaged over the whole latitude bin"
              + ("\nAGN: Rubin MAF quasar counts (Shen+20 QLF, M_i < −20), r-band SFD98 extinction applied per "
                 "nside-256 pixel, then averaged\n(not a catalog: no Poisson error). "
-                "Dust-free density 385 per deg². SFD is unreliable at |b| < 5°.  See docs/SOURCE_NOTES_rates.md"
+                "Dust-free density 385 per deg². SFD is unreliable at |b| < 5°."
                 if agn is not None else ""),
              ha="left", va="top", fontsize=NOTE_SIZE, color=INK_2)
     save(fig, "01_density_vs_latitude.png")

@@ -1,7 +1,7 @@
 """Light-curve models for sampled sources. One interface: ``mag(mjd, band)`` and ``mean_mag(band)``.
 
 All curves are noise-free. Noise comes from the real image in pixel injection, and from
-``noise.py`` in catalog-level studies. See SOURCE_NOTES.md for what each model does and does not do.
+``noise.py`` in catalog-level studies.
 """
 from __future__ import annotations
 
@@ -61,7 +61,7 @@ class Cepheid(Source):
 
     The PCA file has no ugrizy filters. Each band's phased curve is interpolated in wavelength
     between the Johnson/Cousins PCA curves, so amplitude and phase lag both vary with band.
-    u has no blueward anchor and reuses B (flagged in SOURCE_NOTES). First-overtone stars
+    u has no blueward anchor and reuses B (the weakest band). First-overtone stars
     (pmode = 1) use period1 with a 0.5-times-scaled shape, a stand-in: Bras+2025 is F-mode only.
     """
     kind = "CEP"
